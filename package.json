@@ -1,0 +1,16 @@
+{
+  "name": "atlas-discovery-engine",
+  "version": "0.1.0",
+  "description": "A working vertical slice of a universal discovery engine — knowledge graph across jobs, scholarships, and projects.",
+  "main": "src/server.js",
+  "scripts": {
+    "seed": "node --no-warnings src/seed.js",
+    "crawl": "node --no-warnings src/crawler.js",
+    "start": "node --no-warnings src/server.js",
+    "dev": "node --no-warnings --watch src/server.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Atlas — Discovery Engine</title>
+<link rel="stylesheet" href="/style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300..900&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="grain"></div>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="/" class="wordmark">Atlas<span class="wordmark-dot">·</span></a>
+      <nav class="topnav">
+        <button class="navlink active" data-type="">All</button>
+        <button class="navlink" data-type="job">Jobs</button>
+        <button class="navlink" data-type="scholarship">Scholarships</button>
+        <button class="navlink" data-type="project">Projects</button>
+        <button class="navlink" data-type="organization">Organizations</button>
+        <button class="navlink" data-type="topic">Topics</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="view-search" class="view">
+    <section class="hero">
+      <p class="eyebrow">A discovery layer for scattered opportunity</p>
+      <h1 class="hero-title">Search across jobs, scholarships,<br>tools, and the people behind them.</h1>
+      <form id="search-form" class="search-form" autocomplete="off">
+        <input id="search-input" type="text" placeholder="Try “machine learning”, “scholarship”, or “remote”" />
+        <button type="submit">Search</button>
+      </form>
+      <p class="hint">Every result carries a trust signal — sourced, verified, and linked to what surrounds it.</p>
+    </section>
+
+    <section id="stats-bar" class="stats-bar"></section>
+
+    <section id="results" class="results"></section>
+  </main>
+
+  <main id="view-entity" class="view hidden">
+    <button id="back-btn" class="back-btn">← Back to search</button>
+    <article id="entity-detail" class="entity-detail"></article>
+
+    <section class="connections">
+      <h2 class="connections-title">Connections</h2>
+      <div id="connections-list" class="connections-list"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Atlas knowledge graph — a working slice of a domain-agnostic discovery engine. Sourced from RemoteOK, GitHub, and Indian scholarship portals.</p>
+  </footer>
+
+  <script src="/app.js"></script>
+</body>
+</html>
